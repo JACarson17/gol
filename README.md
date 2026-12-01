@@ -10,7 +10,11 @@ Run main.py
 KEY COMMANDS
 
 enter/return : New random generation
+
 tab : pause the simulation
+
 space : step the simulation ahead by one step
+
 backspace : clear the board
+
 click a tile : flip it
